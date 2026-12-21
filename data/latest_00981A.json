@@ -1,131 +1,131 @@
 {
-  "data_date": "2026-12-18",
-  "fetched_at": "2026-12-18T16:54:36",
+  "data_date": "2026-12-21",
+  "fetched_at": "2026-12-21T12:44:59",
   "holdings": [
     {
       "ticker": "2330",
       "name": "台積電",
-      "weight": 17.01,
+      "weight": 17.37,
       "shares": 20216000
     },
     {
       "ticker": "2383",
       "name": "台光電",
-      "weight": 8.13,
+      "weight": 7.92,
       "shares": 5432000
     },
     {
       "ticker": "3017",
       "name": "奇鋐",
-      "weight": 7.67,
+      "weight": 7.52,
       "shares": 7732000
     },
     {
       "ticker": "2454",
       "name": "聯發科",
-      "weight": 6.89,
+      "weight": 7.19,
       "shares": 4793000
     },
     {
       "ticker": "2345",
       "name": "智邦",
-      "weight": 6.15,
+      "weight": 6.08,
       "shares": 8443000
-    },
-    {
-      "ticker": "3653",
-      "name": "健策",
-      "weight": 5.78,
-      "shares": 2689000
     },
     {
       "ticker": "3711",
       "name": "日月光投控",
-      "weight": 5.71,
+      "weight": 5.88,
       "shares": 27417000
+    },
+    {
+      "ticker": "3653",
+      "name": "健策",
+      "weight": 5.49,
+      "shares": 2689000
     },
     {
       "ticker": "3037",
       "name": "欣興",
-      "weight": 5.22,
+      "weight": 5.31,
       "shares": 20843000
     },
     {
       "ticker": "6223",
       "name": "旺矽",
-      "weight": 4.17,
+      "weight": 3.82,
       "shares": 2813000
-    },
-    {
-      "ticker": "3443",
-      "name": "創意",
-      "weight": 3.45,
-      "shares": 1288000
     },
     {
       "ticker": "2308",
       "name": "台達電",
-      "weight": 3.37,
+      "weight": 3.52,
       "shares": 8106000
+    },
+    {
+      "ticker": "3443",
+      "name": "創意",
+      "weight": 3.43,
+      "shares": 1288000
     },
     {
       "ticker": "2327",
       "name": "國巨*",
-      "weight": 3.23,
+      "weight": 3.27,
       "shares": 23519000
+    },
+    {
+      "ticker": "6669",
+      "name": "緯穎",
+      "weight": 2.56,
+      "shares": 3897561
     },
     {
       "ticker": "2368",
       "name": "金像電",
-      "weight": 2.48,
+      "weight": 2.4,
       "shares": 9220000
     },
     {
       "ticker": "3665",
       "name": "貿聯-KY",
-      "weight": 2.4,
+      "weight": 2.33,
       "shares": 4539848
-    },
-    {
-      "ticker": "6669",
-      "name": "緯穎",
-      "weight": 2.26,
-      "shares": 3574561
     },
     {
       "ticker": "2303",
       "name": "聯電",
-      "weight": 2.06,
+      "weight": 2.09,
       "shares": 60392000
     },
     {
       "ticker": "6274",
       "name": "台燿",
-      "weight": 1.67,
+      "weight": 1.69,
       "shares": 7342000
     },
     {
       "ticker": "6805",
       "name": "富世達",
-      "weight": 1.03,
+      "weight": 1.0,
       "shares": 1877000
     },
     {
       "ticker": "5274",
       "name": "信驊",
-      "weight": 1.02,
+      "weight": 0.96,
       "shares": 206900
     },
     {
       "ticker": "2449",
       "name": "京元電子",
-      "weight": 0.54,
+      "weight": 0.55,
       "shares": 7956450
     },
     {
       "ticker": "8996",
       "name": "高力",
-      "weight": 0.53,
+      "weight": 0.54,
       "shares": 981000
     },
     {
@@ -147,21 +147,21 @@
       "shares": 482000
     },
     {
+      "ticker": "2618",
+      "name": "長榮航",
+      "weight": 0.32,
+      "shares": 16951000
+    },
+    {
       "ticker": "6271",
       "name": "同欣電",
       "weight": 0.28,
       "shares": 3510000
     },
     {
-      "ticker": "2618",
-      "name": "長榮航",
-      "weight": 0.25,
-      "shares": 13951000
-    },
-    {
       "ticker": "3264",
       "name": "欣銓",
-      "weight": 0.2,
+      "weight": 0.21,
       "shares": 3460000
     },
     {
@@ -189,10 +189,16 @@
       "shares": 69000
     },
     {
-      "ticker": "8358",
-      "name": "金居",
-      "weight": 0.07,
-      "shares": 654000
+      "ticker": "1590",
+      "name": "亞德客-KY",
+      "weight": 0.06,
+      "shares": 158000
+    },
+    {
+      "ticker": "2049",
+      "name": "上銀",
+      "weight": 0.05,
+      "shares": 350000
     },
     {
       "ticker": "4979",
@@ -207,6 +213,12 @@
       "shares": 592000
     },
     {
+      "ticker": "8358",
+      "name": "金居",
+      "weight": 0.04,
+      "shares": 354000
+    },
+    {
       "ticker": "2002",
       "name": "中鋼",
       "weight": 0.04,
@@ -217,12 +229,6 @@
       "name": "華通",
       "weight": 0.04,
       "shares": 501000
-    },
-    {
-      "ticker": "1590",
-      "name": "亞德客-KY",
-      "weight": 0.03,
-      "shares": 78000
     },
     {
       "ticker": "6187",
