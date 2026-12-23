@@ -252,6 +252,11 @@ td { padding: 7px 8px; }
 #tbl td, #diff-content td { white-space: nowrap; }
 }
 </style>
+<style>
+.quote-link { color: inherit; text-decoration: underline; text-decoration-color: var(--border); text-underline-offset: 3px; }
+.quote-link:hover { color: var(--accent); text-decoration-color: currentColor; }
+</style>
+<script src="https://majorsh.pages.dev/quote-viewer.js" defer></script>
 </head>
 <body>
 <header>
@@ -558,7 +563,7 @@ changePStr = `<span class="${cls}">${sign}${r.changeP.toFixed(2)}%</span>`;
 return `<tr>
 <td class="num" style="color:var(--muted-2)">${r.rank}</td>
 <td style="color:var(--accent);font-weight:600">${r.ticker || '─'}</td>
-<td><b>${r.name}</b></td>
+<td>${nameLink(r.ticker, r.name)}</td>
 <td class="num">${priceStr}</td>
 <td class="num">${changeStr}</td>
 <td class="num">${changePStr}</td>
@@ -608,6 +613,12 @@ function toggleTheme() { applyTheme(document.documentElement.getAttribute('data-
     mq.addEventListener ? mq.addEventListener('change', h) : mq.addListener(h);
   } catch (e) {}
 })();
+
+// 個股頁（K 線、KD、MACD、大股東籌碼）；由 quote-viewer.js 在頁內開啟，載入失敗時開新分頁
+function nameLink(ticker, name) {
+  if (!/^\d{4}[0-9A-Z]*$/.test(ticker || '')) return `<b>${name}</b>`;
+  return `<a class="quote-link" data-quote="${ticker}" data-name="${name}" href="https://majorsh.pages.dev/quote/?code=${ticker}" target="_blank" rel="noopener" title="股價走勢與大股東籌碼"><b>${name}</b></a>`;
+}
 
 function tickerLabel(r) {
 return r.ticker ? `${r.ticker} ${r.name}` : r.name;
@@ -697,7 +708,7 @@ const sc = r.deltaS > 0 ? 'var(--up)' : r.deltaS < 0 ? 'var(--dn)' : 'var(--mute
 const sSign = r.deltaS > 0 ? '+' : '';
 return `<tr>
 <td style="color:var(--accent)">${r.ticker||'─'}</td>
-<td><b>${r.name}</b></td>
+<td>${nameLink(r.ticker, r.name)}</td>
 <td class="num">${r.ow.toFixed(2)}%</td>
 <td class="num">${r.nw.toFixed(2)}%</td>
 <td class="num ${wc}">${r.deltaW !== 0 ? wSign+r.deltaW.toFixed(2)+'%' : '─'}</td>
@@ -779,7 +790,7 @@ const dss = (o && n)
 : `<b style="color:var(--up)">+${fmt(ns)}</b>`);
 return `<tr class="${cls}">
 <td style="color:var(--accent)">${(o||n).ticker||'─'}</td>
-<td><b>${name}</b></td>
+<td>${nameLink((o||n).ticker, name)}</td>
 <td class="num">${o ? ow.toFixed(2)+'%' : '─'}</td>
 <td class="num">${n ? nw.toFixed(2)+'%' : '─'}</td>
 <td class="num ${wc}">${deltaW !== 0 ? (deltaW>0?'+':'')+deltaW.toFixed(2)+'%' : '─'}</td>
