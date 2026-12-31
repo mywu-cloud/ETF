@@ -1,35 +1,41 @@
 {
-  "data_date": "2026-12-30",
-  "fetched_at": "2026-12-30T18:41:55",
+  "data_date": "2026-12-31",
+  "fetched_at": "2026-12-31T12:45:24",
   "holdings": [
     {
       "ticker": "2330",
       "name": "台積電",
-      "weight": 17.86,
+      "weight": 17.78,
       "shares": 20216000
     },
     {
       "ticker": "3017",
       "name": "奇鋐",
-      "weight": 7.67,
+      "weight": 7.55,
       "shares": 7732000
     },
     {
       "ticker": "2454",
       "name": "聯發科",
-      "weight": 7.24,
+      "weight": 7.33,
       "shares": 4793000
     },
     {
       "ticker": "2383",
       "name": "台光電",
-      "weight": 6.88,
+      "weight": 6.84,
       "shares": 4959000
+    },
+    {
+      "ticker": "2345",
+      "name": "智邦",
+      "weight": 6.24,
+      "shares": 8132000
     },
     {
       "ticker": "3653",
       "name": "健策",
-      "weight": 6.09,
+      "weight": 6.01,
       "shares": 2689000
     },
     {
@@ -39,28 +45,22 @@
       "shares": 27417000
     },
     {
-      "ticker": "2345",
-      "name": "智邦",
-      "weight": 5.63,
-      "shares": 8132000
-    },
-    {
       "ticker": "3037",
       "name": "欣興",
-      "weight": 5.34,
+      "weight": 5.35,
       "shares": 20843000
+    },
+    {
+      "ticker": "2308",
+      "name": "台達電",
+      "weight": 3.7,
+      "shares": 8106000
     },
     {
       "ticker": "3443",
       "name": "創意",
       "weight": 3.59,
       "shares": 1288000
-    },
-    {
-      "ticker": "2308",
-      "name": "台達電",
-      "weight": 3.59,
-      "shares": 8106000
     },
     {
       "ticker": "6223",
@@ -71,31 +71,31 @@
     {
       "ticker": "2327",
       "name": "國巨*",
-      "weight": 3.23,
+      "weight": 3.21,
       "shares": 23519000
     },
     {
       "ticker": "6669",
       "name": "緯穎",
-      "weight": 2.73,
+      "weight": 2.64,
       "shares": 4077561
     },
     {
       "ticker": "2368",
       "name": "金像電",
-      "weight": 2.33,
+      "weight": 2.34,
       "shares": 9220000
     },
     {
       "ticker": "3665",
       "name": "貿聯-KY",
-      "weight": 2.22,
+      "weight": 2.23,
       "shares": 4539848
     },
     {
       "ticker": "6274",
       "name": "台燿",
-      "weight": 1.65,
+      "weight": 1.66,
       "shares": 7342000
     },
     {
@@ -107,25 +107,25 @@
     {
       "ticker": "6805",
       "name": "富世達",
-      "weight": 1.01,
+      "weight": 1.02,
       "shares": 1877000
     },
     {
       "ticker": "5274",
       "name": "信驊",
-      "weight": 0.82,
+      "weight": 0.84,
       "shares": 206900
     },
     {
       "ticker": "2449",
       "name": "京元電子",
-      "weight": 0.54,
+      "weight": 0.55,
       "shares": 7956450
     },
     {
       "ticker": "8996",
       "name": "高力",
-      "weight": 0.5,
+      "weight": 0.51,
       "shares": 981000
     },
     {
@@ -137,32 +137,32 @@
     {
       "ticker": "2317",
       "name": "鴻海",
-      "weight": 0.42,
+      "weight": 0.43,
       "shares": 4637000
     },
     {
       "ticker": "6271",
       "name": "同欣電",
-      "weight": 0.34,
+      "weight": 0.35,
       "shares": 4010000
+    },
+    {
+      "ticker": "2301",
+      "name": "光寶科",
+      "weight": 0.35,
+      "shares": 3676000
+    },
+    {
+      "ticker": "2618",
+      "name": "長榮航",
+      "weight": 0.34,
+      "shares": 16951000
     },
     {
       "ticker": "6510",
       "name": "精測",
       "weight": 0.34,
       "shares": 482000
-    },
-    {
-      "ticker": "2618",
-      "name": "長榮航",
-      "weight": 0.33,
-      "shares": 16951000
-    },
-    {
-      "ticker": "2301",
-      "name": "光寶科",
-      "weight": 0.25,
-      "shares": 2686000
     },
     {
       "ticker": "2891",
@@ -207,6 +207,12 @@
       "shares": 444000
     },
     {
+      "ticker": "1319",
+      "name": "東陽",
+      "weight": 0.04,
+      "shares": 1120000
+    },
+    {
       "ticker": "2002",
       "name": "中鋼",
       "weight": 0.04,
@@ -229,12 +235,6 @@
       "name": "上銀",
       "weight": 0.02,
       "shares": 130000
-    },
-    {
-      "ticker": "1319",
-      "name": "東陽",
-      "weight": 0.02,
-      "shares": 800000
     },
     {
       "ticker": "2455",
